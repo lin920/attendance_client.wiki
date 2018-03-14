@@ -34,6 +34,5 @@
 >                 "redirect_uri" :"http%3a%2f%2f155.test.intra.guocihuatai.com%2fui",   //重定向地址，需要进行UrlEncode
 >                 "state" : "guocihuatai",   //用于保持请求和回调的状态，授权请求后原样带回给企业。该参数可用于防止csrf攻击（跨站请求伪造攻击），建议企业带上该参数
 >                 "href" : "",    //自定义样式链接，企业可根据实际需求覆盖默认样式。详见文档底部FAQ
-
 >             });
 >         }
