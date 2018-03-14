@@ -26,7 +26,7 @@
     >     <script src="http://rescdn.qqmail.com/node/ww/wwopenmng/js/sso/wwLogin-1.0.0.js" type="text/javascript" charset="utf-8"></script>
 
   * 然后在mounted钩子里实现：
-  ``mounted(){
+>   mounted(){
             window.WwLogin({
                 "id" : "wx_reg",  //显示二维码的容器id
                 "appid" : "ww22c9df14d89aff1f",//企业微信的cropID，在 企业微信管理端->我的企业 中查看
@@ -36,4 +36,4 @@
                 "href" : "",    //自定义样式链接，企业可根据实际需求覆盖默认样式。详见文档底部FAQ
 
             });
-        }``
+        }
